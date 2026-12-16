@@ -51,6 +51,11 @@ npm run dev
 1. Open `http://localhost:5173` in your browser.
 2. Upload a PDF on the **Home** page.
 3. Ask questions on the **Chat** page.
+4. demo screenshorts：
+<img width="1920" height="963" alt="屏幕截图 2026-07-14 004758" src="https://github.com/user-attachments/assets/9732a999-cf70-4b82-ae90-19a989cc8d22" />
+<img width="1920" height="959" alt="屏幕截图 2026-07-14 004737" src="https://github.com/user-attachments/assets/c242f6e7-ca28-482d-842a-6fb40b8fe1eb" />
+<img width="1912" height="953" alt="屏幕截图 2026-07-14 004749" src="https://github.com/user-attachments/assets/5d5ddd33-33be-41b6-9ad9-9108256ac450" />
+
 
 ## API Endpoints
 
